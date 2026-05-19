@@ -1,0 +1,60 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(start *)",
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "Bash(gh repo *)",
+      "Bash(npx --version)",
+      "Bash(git *)",
+      "Bash(mkdir -p \"C:/Users/22624/Desktop/first-cc/.claude/skills\")",
+      "Bash(cp -r \"C:/Users/22624/Desktop/first-cc/agent-skills/skills/composition-patterns\" \"C:/Users/22624/Desktop/first-cc/.claude/skills/\")",
+      "Bash(cp -r \"C:/Users/22624/Desktop/first-cc/agent-skills/skills/deploy-to-vercel\" \"C:/Users/22624/Desktop/first-cc/.claude/skills/\")",
+      "Bash(cp -r \"C:/Users/22624/Desktop/first-cc/agent-skills/skills/react-best-practices\" \"C:/Users/22624/Desktop/first-cc/.claude/skills/\")",
+      "Bash(cp -r \"C:/Users/22624/Desktop/first-cc/agent-skills/skills/react-native-skills\" \"C:/Users/22624/Desktop/first-cc/.claude/skills/\")",
+      "Bash(winget *)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(npx skills *)",
+      "Bash(npx gh *)",
+      "Bash(npm install *)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs:$HOME/AppData/Roaming/npm\")",
+      "Bash(opencli --version)",
+      "Bash(opencli doctor *)",
+      "Bash(opencli list *)",
+      "Bash(opencli xiaohongshu *)",
+      "Bash(opencli --help)",
+      "Bash(curl *)",
+      "Bash(where chrome *)",
+      "Bash(where google-chrome *)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Read(//c/Program Files \\(x86\\)/Google/Chrome/Application/**)",
+      "Bash(/c/Program Files/Google/Chrome/Application/chrome.exe *)",
+      "Bash(explorer C:\\\\Users\\\\22624\\\\Desktop\\\\first-cc\\\\output\\\\xhs-images *)",
+      "Bash(cmd.exe /c \"start C:\\\\Users\\\\22624\\\\Desktop\\\\first-cc\\\\output\\\\xhs-images\")",
+      "Skill(update-config)",
+      "Bash(powershell *)",
+      "Bash(gh --version)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c \"(New-Object Media.SoundPlayer 'C:\\Windows\\Media\\Windows Ding.wav').PlaySync()\""
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "python C:/Users/22624/Desktop/first-cc/.claude/statusline.py"
+  }
+}
